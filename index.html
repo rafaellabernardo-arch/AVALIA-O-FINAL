@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&display=swap"
+      rel="stylesheet"
+    />
+    <title>Guia Interativo de Logica de Programação em JavaScript</title>
+  </head>
+
+
+  <body>
+
+    <header class="header">
+      <section>
+        <a href="#" class="logo">
+          <img src="sol.png" alt="logo" />
+        </a>
+
+        <nav class="navbar">
+          <a href="#Home">Home</a>
+          <a href="#Sobre">Sobre</a>
+          <a href="#Menu">Menu</a>
+        </nav>
+      
+        <div class="icons">
+          <img width="30" height="30" src="search.png" alt="buscar" />
+          <img width="30" height="30" src="home.png" alt="início" />
+        </div>
+      </section>
+    </header>
+ <main class="container">
+      <h1>Guia Interativo de Logica de Programacao em JavaScript</h1>
+
+      <!-- Seção 1: Variáveis e Tipos de Dados -->
+      <section class="content-section" id="variaveis">
+        <h2> Variaveis e Tipos de Dados</h2>
+        
+        <div class="explanation">
+          <h3>Explicacao</h3>
+          <p>Variaveis sao como caixas que armazenam informacaes. Em JavaScript, podemos usar <code>let</code>, <code>const</code> ou <code>var</code> para criar variáveis. Os principais tipos de dados são:</p>
+          <ul>
+            <li><strong>String:</strong> textos entre aspas ("texto" ou 'texto')</li>
+            <li><strong>Number:</strong> numeros (10, 3.14, -5)</li>
+            <li><strong>Boolean:</strong> verdadeiro (true) ou falso (false)</li>
+            <li><strong>Undefined:</strong> variável sem valor atribuido</li>
+            <li><strong>Null:</strong> ausencia intencional de valor</li>
+          </ul>
+        </div>
+
+        <div class="code-example">
+          <h3> Exemplo de Codigo</h3>
+          <pre><code>let nome = "Maria";
+const idade = 25;
+let estudante = true;
+let cidade;
+
+console.log(nome);        // Maria
+console.log(idade);       // 25
+console.log(estudante);   // true
+console.log(cidade);      // undefined</code></pre>
+        </div>
+
+        <div class="interactive-example">
+          <h3> Exemplo Prático Interativo</h3>
+          <p>Digite seu nome e idade para ver as variáveis em ação:</p>
+          <input type="text" id="inputNome" placeholder="Digite seu nome">
+          <input type="number" id="inputIdade" placeholder="Digite sua idade">
+          <button onclick="testarVariaveis()">Testar</button>
+          <div id="resultadoVariaveis" class="result"></div>
+        </div>
+      </section>
+
+    
+      <section class="content-section" id="arrays">
+        <h2> Arrays</h2>
+        
+        <div class="explanation">
+          <h3>Explicacao</h3>
+          <p>Arrays são listas que armazenam multiplos valores em uma unica variavel. Cada item tem uma posição (indice) que começa em 0.</p>
+          <ul>
+            <li>Criar array: <code>let frutas = ["maçã", "banana", "laranja"]</code></li>
+            <li>Acessar item: <code>frutas[0]</code> retorna "maçã"</li>
+            <li>Adicionar item: <code>frutas.push("uva")</code></li>
+            <li>Tamanho do array: <code>frutas.length</code></li>
+          </ul>
+        </div>
+
+        <div class="code-example">
+          <h3> Exemplo de Codigo</h3>
+          <pre><code>let cores = ["vermelho", "azul", "verde"];
+
+console.log(cores[0]);      // vermelho
+console.log(cores.length);  // 3
+
+cores.push("amarelo");
+console.log(cores);         // ["vermelho", "azul", "verde", "amarelo"]</code></pre>
+        </div>
+
+        <div class="interactive-example">
+          <h3> Exemplo Prático Interativo</h3>
+          <p>Adicione frutas à sua lista:</p>
+          <input type="text" id="inputFruta" placeholder="Digite uma fruta">
+          <button onclick="adicionarFruta()">Adicionar</button>
+          <button onclick="limparFrutas()">Limpar Lista</button>
+          <div id="resultadoArrays" class="result"></div>
+        </div>
+      </section>
+
+      <!-- Seção 3: Operadores Matemáticos -->
+      <section class="content-section" id="operadores-matematicos">
+        <h2> Operadores Matematicos</h2>
+        
+        <div class="explanation">
+          <h3>Explicacao</h3>
+          <p>Operadores matematicos são usados para realizar cálculos:</p>
+          <ul>
+            <li><code>+</code> Adicao</li>
+            <li><code>-</code> Subtracao</li>
+            <li><code>*</code> Multiplicacao</li>
+            <li><code>/</code> Divisao</li>
+            <li><code>%</code> Resto da divisao (modulo)</li>
+            <li><code>**</code> Potenciacao</li>
+          </ul>
+        </div>
+
+        <div class="code-example">
+          <h3> Exemplo de Codigo</h3>
+          <pre><code>let a = 10;
+let b = 3;
+
+console.log(a + b);  // 13
+console.log(a - b);  // 7
+console.log(a * b);  // 30
+console.log(a / b);  // 3.333...
+console.log(a % b);  // 1
+console.log(a ** b); // 1000</code></pre>
+        </div>
+
+        <div class="interactive-example">
+          <h3> Exemplo Pratico Interativo</h3>
+          <p>Calculadora simples:</p>
+          <input type="number" id="num1" placeholder="Número 1">
+          <select id="operador">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">×</option>
+            <option value="/">/</option>
+            <option value="%">%</option>
+          </select>
+          <input type="number" id="num2" placeholder="Número 2">
+          <button onclick="calcular()">Calcular</button>
+          <div id="resultadoCalculo" class="result"></div>
+        </div>
+      </section>
+
+      <!-- Seção 4: Operadores Relacionais -->
+      <section class="content-section" id="operadores-relacionais">
+        <h2>Operadores Relacionais</h2>
+        
+        <div class="explanation">
+          <h3>Explicacao</h3>
+          <p>Operadores relacionais comparam valores e retornam true ou false:</p>
+          <ul>
+            <li><code>==</code> Igual a (compara valores)</li>
+            <li><code>===</code> Estritamente igual (compara valores e tipos)</li>
+            <li><code>!=</code> Diferente de</li>
+            <li><code>!==</code> Estritamente diferente</li>
+            <li><code>&gt;</code> Maior que</li>
+            <li><code>&lt;</code> Menor que</li>
+            <li><code>&gt;=</code> Maior ou igual</li>
+            <li><code>&lt;=</code> Menor ou igual</li>
+          </ul>
+        </div>
+
+        <div class="code-example">
+          <h3> Exemplo de Código</h3>
+          <pre><code>let x = 5;
+let y = "5";
+
+console.log(x == y);   // true (compara apenas valor)
+console.log(x === y);  // false (compara valor e tipo)
+console.log(x > 3);    // true
+console.log(x <= 5);   // true
+console.log(x != 10);  // true</code></pre>
+        </div>
+
+        <div class="interactive-example">
+          <h3> Exemplo Prático Interativo</h3>
+          <p>Compare dois valores:</p>
+          <input type="text" id="valor1" placeholder="Valor 1">
+          <select id="operadorRelacional">
+            <option value="==">==</option>
+            <option value="===">=== </option>
+            <option value=">">></option>
+            <option value="<"><</option>
+            <option value=">=">=</option>
+            <option value="<="><=</option>
+          </select>
+          <input type="text" id="valor2" placeholder="Valor 2">
+          <button onclick="compararValores()">Comparar</button>
+          <div id="resultadoComparacao" class="result"></div>
+        </div>
+      </section>
+
+      <!-- Seção 5: Operadores Lógicos -->
+      <section class="content-section" id="operadores-logicos">
+        <h2> Operadores Logicos</h2>
+        
+        <div class="explanation">
+          <h3>Explicaçcao</h3>
+          <p>Operadores lógicos combinam ou invertem valores booleanos:</p>
+          <ul>
+            <li><code>&&</code> E (AND) - retorna true se AMBOS forem true</li>
+            <li><code>||</code> OU (OR) - retorna true se PELO MENOS UM for true</li>
+            <li><code>!</code> NÃO (NOT) - inverte o valor booleano</li>
+          </ul>
+        </div>
+
+        <div class="code-example">
+          <h3> Exemplo de Codigo</h3>
+          <pre><code>let temCNH = true;
+let maiorDeIdade = true;
+let cansado = false;
+
+console.log(temCNH && maiorDeIdade);        // true
+console.log(temCNH && cansado);             // false
+console.log(temCNH || cansado);             // true
+console.log(!cansado);                      // true</code></pre>
+        </div>
+
+        <div class="interactive-example">
+          <h3> Exemplo Pratico Interativo</h3>
+          <p>Verificador de entrada em balada:</p>
+          <label><input type="checkbox" id="checkMaiorIdade"> Maior de 18 anos</label><br>
+          <label><input type="checkbox" id="checkConvite"> Tem convite</label><br>
+          <button onclick="verificarEntrada()">Verificar Entrada</button>
+          <div id="resultadoLogico" class="result"></div>
+        </div>
+      </section>
+
+     
+      <section class="content-section" id="if-else">
+        <h2> Estrutura Condicional IF/ELSE</h2>
+        
+        <div class="explanation">
+          <h3>Explicacao</h3>
+          <p>A estrutura IF/ELSE permite executar codigo baseado em condicoes:</p>
+          <ul>
+            <li><code>if</code> - executa se a condicao for verdadeira</li>
+            <li><code>else if</code> - testa outra condição se a anterior for falsa</li>
+            <li><code>else</code> - executa se todas as condições forem falsas</li>
+          </ul>
+        </div>
+
+        <div class="code-example">
+          <h3> Exemplo de Codigo</h3>
+          <pre><code>let nota = 7;
+
+if (nota >= 9) {
+    console.log("Excelente!");
+} else if (nota >= 7) {
+    console.log("Bom!");
+} else if (nota >= 5) {
+    console.log("Regular");
+} else {
+    console.log("Precisa melhorar");
+}</code></pre>
+        </div>
+
+        <div class="interactive-example">
+          <h3> Exemplo Prático Interativo</h3>
+          <p>Verificador de nota:</p>
+          <input type="number" id="inputNota" placeholder="Digite sua nota (0-10)" min="0" max="10">
+          <button onclick="verificarNota()">Verificar Nota</button>
+          <div id="resultadoIfElse" class="result"></div>
+        </div>
+      </section>
+
+      <section class="content-section" id="switch-case">
+        <h2> Estrutura de Seleção SWITCH/CASE</h2>
+        
+        <div class="explanation">
+          <h3>Explicacao</h3>
+          <p>O SWITCH/CASE e usado quando precisamos comparar um valor com multiplas opções especificas:</p>
+          <ul>
+            <li><code>switch</code> - inicia a estrutura com a variável a ser testada</li>
+            <li><code>case</code> - cada possível valor</li>
+            <li><code>break</code> - interrompe a execução</li>
+            <li><code>default</code> - executado se nenhum case corresponder</li>
+          </ul>
+        </div>
+
+        <div class="code-example">
+          <h3> Exemplo de Codigo</h3>
+          <pre><code>let diaSemana = 3;
+let nomeDia;
+
+switch(diaSemana) {
+    case 1:
+        nomeDia = "Domingo";
+        break;
+    case 2:
+        nomeDia = "Segunda";
+        break;
+    case 3:
+        nomeDia = "Terça";
+        break;
+    default:
+        nomeDia = "Dia inválido";
+}
+console.log(nomeDia); // Terça</code></pre>
+        </div>
+
+        <div class="interactive-example">
+          <h3> Exemplo Prático Interativo</h3>
+          <p>Escolha um dia da semana:</p>
+          <select id="selectDia">
+            <option value="1">Domingo</option>
+            <option value="2">Segunda-feira</option>
+            <option value="3">Terça-feira</option>
+            <option value="4">Quarta-feira</option>
+            <option value="5">Quinta-feira</option>
+            <option value="6">Sexta-feira</option>
+            <option value="7">Sábado</option>
+          </select>
+          <button onclick="verificarDia()">Ver Mensagem</button>
+          <div id="resultadoSwitch" class="result"></div>
+        </div>
+      </section>
+
+      <!-- Seção 8: While -->
+      <section class="content-section" id="while">
+        <h2> Estrutura de Repetição WHILE</h2>
+        
+        <div class="explanation">
+          <h3>Explicação</h3>
+          <p>O WHILE repete um bloco de código enquanto uma condição for verdadeira. A condição é verificada ANTES de executar o código:</p>
+          <ul>
+            <li>Verifica a condição primeiro</li>
+            <li>Se verdadeira, executa o código</li>
+            <li>Repete até a condição ser falsa</li>
+            <li>Cuidado: pode nunca executar se a condição for falsa desde o início</li>
+          </ul>
+        </div>
+
+        <div class="code-example">
+          <h3> Exemplo de Código</h3>
+          <pre><code>let contador = 1;
+
+while (contador <= 5) {
+    console.log("Contagem: " + contador);
+    contador++;
+}
+// Saída: Contagem: 1, 2, 3, 4, 5</code></pre>
+        </div>
+
+        <div class="interactive-example">
+          <h3> Exemplo Prático Interativo</h3>
+          <p>Contador com WHILE:</p>
+          <input type="number" id="inputLimite" placeholder="Contar até..." value="5" min="1" max="20">
+          <button onclick="executarWhile()">Iniciar Contagem</button>
+          <div id="resultadoWhile" class="result"></div>
+        </div>
+      </section>
+
+      <!-- Seção 9: For -->
+      <section class="content-section" id="for">
+        <h2> Estrutura de Repetição FOR</h2>
+        
+        <div class="explanation">
+          <h3>Explicação</h3>
+          <p>O FOR é usado quando sabemos quantas vezes queremos repetir o código:</p>
+          <ul>
+            <li><code>for (inicialização; condição; incremento)</code></li>
+            <li>Inicialização: define o contador</li>
+            <li>Condição: quando parar</li>
+            <li>Incremento: como aumentar o contador</li>
+          </ul>
+        </div>
+
+        <div class="code-example">
+          <h3>💻 Exemplo de Código</h3>
+          <pre><code>for (let i = 0; i < 5; i++) {
+    console.log("Repetição " + i);
+}
+
+// Percorrer um array
+let frutas = ["maçã", "banana", "laranja"];
+for (let i = 0; i < frutas.length; i++) {
+    console.log(frutas[i]);
+}</code></pre>
+        </div>
+
+        <div class="interactive-example">
+          <h3> Exemplo Prático Interativo</h3>
+          <p>Gerador de tabuada:</p>
+          <input type="number" id="inputTabuada" placeholder="Número" value="5" min="1" max="10">
+          <button onclick="gerarTabuada()">Gerar Tabuada</button>
+          <div id="resultadoFor" class="result"></div>
+        </div>
+      </section>
+
+      <!-- Seção 10: Do While -->
+      <section class="content-section" id="do-while">
+        <h2> Estrutura de Repetição DO WHILE</h2>
+        
+        <div class="explanation">
+          <h3>Explicação</h3>
+          <p>O DO WHILE é similar ao WHILE, mas a condição é verificada DEPOIS de executar o código, garantindo pelo menos uma execução:</p>
+          <ul>
+            <li>Executa o código primeiro</li>
+            <li>Depois verifica a condição</li>
+            <li>Garante pelo menos uma execução</li>
+            <li>Útil quando queremos executar ao menos uma vez</li>
+          </ul>
+        </div>
+
+        <div class="code-example">
+          <h3> Exemplo de Código</h3>
+          <pre><code>let numero = 1;
+
+do {
+    console.log("Número: " + numero);
+    numero++;
+} while (numero <= 5);
+
+// Executa mesmo se a condição for falsa no início
+let x = 10;
+do {
+    console.log("Executou uma vez!");
+} while (x < 5); // Mesmo sendo falso, executa uma vez</code></pre>
+        </div>
+
+        <div class="interactive-example">
+          <h3> Exemplo Prático Interativo</h3>
+          <p>Jogo de adivinhação (o código sempre executa ao menos uma vez):</p>
+          <button onclick="jogarAdivinhacao()">Jogar</button>
+          <div id="resultadoDoWhile" class="result"></div>
+        </div>
+      </section>
+
+      <!-- Seção 11: ForEach -->
+      <section class="content-section" id="foreach">
+        <h2> Estrutura de Repetição FOREACH</h2>
+        
+        <div class="explanation">
+          <h3>Explicação</h3>
+          <p>O FOREACH é um método de array que executa uma função para cada elemento:</p>
+          <ul>
+            <li>Específico para arrays</li>
+            <li>Mais simples que o FOR tradicional</li>
+            <li>Acessa diretamente cada elemento</li>
+            <li>Não precisa controlar índices manualmente</li>
+          </ul>
+        </div>
+
+        <div class="code-example">
+          <h3> Exemplo de Código</h3>
+          <pre><code>let numeros = [1, 2, 3, 4, 5];
+
+numeros.forEach(function(numero) {
+    console.log(numero * 2);
+});
+
+// Com arrow function (forma moderna)
+let nomes = ["Ana", "Bruno", "Carlos"];
+nomes.forEach(nome => {
+    console.log("Olá, " + nome + "!");
+});</code></pre>
+        </div>
+
+        <div class="interactive-example">
+          <h3> Exemplo Prático Interativo</h3>
+          <p>Lista de compras:</p>
+          <input type="text" id="inputItem" placeholder="Item da lista">
+          <button onclick="adicionarItem()">Adicionar</button>
+          <button onclick="mostrarLista()">Mostrar Lista</button>
+          <button onclick="limparLista()">Limpar</button>
+          <div id="resultadoForEach" class="result"></div>
+        </div>
+      </section>
+
+      <!-- Seção 12: Funções -->
+      <section class="content-section" id="funcoes">
+        <h2> Funções em JavaScript</h2>
+        
+        <div class="explanation">
+          <h3>Explicação</h3>
+          <p>Funções são blocos de código reutilizáveis que executam uma tarefa específica:</p>
+          <ul>
+            <li><strong>Função tradicional:</strong> <code>function nome() { }</code></li>
+            <li><strong>Arrow function:</strong> <code>const nome = () => { }</code></li>
+            <li><strong>Parâmetros:</strong> valores que a função recebe</li>
+            <li><strong>Return:</strong> valor que a função devolve</li>
+          </ul>
+        </div>
+
+        <div class="code-example">
+          <h3> Exemplo de Código</h3>
+          <pre><code>// Função sem retorno
+function saudar(nome) {
+    console.log("Olá, " + nome + "!");
+}
+
+// Função com retorno
+function somar(a, b) {
+    return a + b;
+}
+
+// Arrow function
+const multiplicar = (a, b) => a * b;
+
+// Usando as funções
+saudar("Maria");           // Olá, Maria!
+let resultado = somar(5, 3);  // 8
+let produto = multiplicar(4, 7); // 28</code></pre>
+        </div>
+
+        <div class="interactive-example">
+          <h3> Exemplo Prático Interativo</h3>
+          <p>Calculadora de IMC (Índice de Massa Corporal):</p>
+          <input type="number" id="inputPeso" placeholder="Peso (kg)" step="0.1">
+          <input type="number" id="inputAltura" placeholder="Altura (m)" step="0.01">
+          <button onclick="calcularIMC()">Calcular IMC</button>
+          <div id="resultadoFuncoes" class="result"></div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2024 Guia Interativo de JavaScript - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+    
+
